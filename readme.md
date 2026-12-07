@@ -4,8 +4,8 @@ Docker images for https://hub.docker.com/u/nordseth.
 
 ```
 KUBE_VERSION="1.37.3"
-HELM_VERSION="4.3.2"
-NIBBLER_VERSION="1.16.2"
+HELM_VERSION="4.3.3"
+NIBBLER_VERSION="1.17.1"
 BUILDCTL_VERSION="0.35.1"
 LEGO_VERSION="5.9.0"
 RUNNER_VERSION="2.338.2"
