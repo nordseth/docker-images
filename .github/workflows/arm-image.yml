@@ -9,6 +9,9 @@ on:
     # GitHub Actions cron is evaluated in UTC.
     - cron:  '15 23 * * THU'
 
+permissions:
+  contents: read
+
 jobs:
   build-push:
     name: build ${{ matrix.image.folder }}
