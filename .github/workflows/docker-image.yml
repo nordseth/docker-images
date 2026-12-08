@@ -66,3 +66,18 @@ jobs:
     - name: Push image
       if: ${{ github.ref == 'refs/heads/main' }}
       run: docker push ${{ matrix.image.push }}
+
+  # Single required check for the branch ruleset, so adding or removing an image
+  # doesn't mean editing the ruleset. Fails unless every matrix build succeeded.
+  all-builds-passed:
+    name: all builds passed
+    needs: build-push
+    if: ${{ always() }}
+    runs-on: ubuntu-24.04
+    steps:
+    - name: Check build results
+      env:
+        RESULT: ${{ needs.build-push.result }}
+      run: |
+        echo "build-push result: $RESULT"
+        test "$RESULT" = "success"
