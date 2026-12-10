@@ -3,7 +3,7 @@ Docker images for https://hub.docker.com/u/nordseth.
 ### tool versions
 
 ```
-KUBE_VERSION="1.37.3"
+KUBE_VERSION="1.37.4"
 HELM_VERSION="4.3.3"
 NIBBLER_VERSION="1.17.1"
 BUILDCTL_VERSION="0.35.1"

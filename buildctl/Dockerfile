@@ -1,7 +1,7 @@
 FROM buildpack-deps:noble-scm
 
 ENV HELM_VERSION="4.3.3" \
-    KUBE_VERSION="1.37.3" \
+    KUBE_VERSION="1.37.4" \
     BUILDCTL_VERSION="0.35.1"
 
 RUN \
