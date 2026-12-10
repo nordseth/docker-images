@@ -1,6 +1,6 @@
 FROM alpine:3
 
-ENV LEGO_VERSION="5.9.0" \
+ENV LEGO_VERSION="5.10.0" \
     KUBE_VERSION="1.37.4"
 
 RUN cd /tmp \
