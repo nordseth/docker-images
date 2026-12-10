@@ -1,7 +1,7 @@
 FROM mcr.microsoft.com/dotnet/sdk:10.0
 
 ENV HELM_VERSION="4.3.3" \
-    KUBE_VERSION="1.37.3" \
+    KUBE_VERSION="1.37.4" \
     NIBBLER_VERSION="1.17.1"
 
 ENV DOTNET_SKIP_WORKLOAD_INTEGRITY_CHECK=true
