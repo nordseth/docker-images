@@ -1,8 +1,8 @@
 FROM mcr.microsoft.com/dotnet/runtime-deps:10.0-noble AS tmp
 
-ARG RUNNER_VERSION="2.339.0"
+ARG RUNNER_VERSION="2.339.1"
 ARG RUNNER_ARCH="x64"
-ARG RUNNER_CONTAINER_HOOKS_VERSION="0.9.0"
+ARG RUNNER_CONTAINER_HOOKS_VERSION="0.9.1"
 
 RUN apt update -y && apt install curl unzip -y
 
