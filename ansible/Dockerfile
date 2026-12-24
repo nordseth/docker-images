@@ -1,7 +1,7 @@
 FROM buildpack-deps:noble-scm
 
 ENV HELM_VERSION="4.3.3" \
-    KUBE_VERSION="1.37.4"
+    KUBE_VERSION="1.38.0"
 
 RUN apt-get update -q \
     && apt-get install -y software-properties-common apt-transport-https curl \
